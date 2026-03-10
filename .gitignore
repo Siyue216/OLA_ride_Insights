@@ -1,0 +1,22 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+.flaskenv
+
+# Optional: Ignore large data files and databases if you don't want them tracked
+# ola_cleaned_data.csv
+# OLA_DataSet.xlsx
+# ola_rides.db
